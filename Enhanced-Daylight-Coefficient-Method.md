@@ -1,6 +1,6 @@
 ### What is the process
 
-[We need a graph here!]
+![enhanced workflow](./img/dc_enhanced_workflow.jpg)
 
 ### Advantages
 
@@ -11,5 +11,3 @@
 5. It runs faster.
 6. Contribution of each light source can be calculated and visualized separately.
 7. Contribution of direct sun and sky are calculate and can be visualized separately.
-
- 
