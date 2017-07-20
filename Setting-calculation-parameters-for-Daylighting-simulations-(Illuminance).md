@@ -1,1 +1,6 @@
-Text goes here.
+1. Selection of ambient parameters for rflux simulations.
+2. Selection of direct parameters for direct-sun simulations.
+3. Should the idea of black octrees be "exposed" in the note..?
+4. Citations: Mardaljevic dissertation, rcontrib presentation, Andy's notes for genBSDF.
+5. The relation between lw and ad ..(should lw be exposed)?
+6. Correlation (kind of) between M-reinhart options and ad values.
