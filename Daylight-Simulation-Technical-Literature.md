@@ -1,6 +1,11 @@
 ## 2017
 [Place holder for David's paper at IBPSA 2017.]
 
+* Subramaniam S, Mistrick RG. 2017. A More Accurate Approach for Calculating Illuminance with Daylight Coefficients. Proceedings of the 2017 Annual IES Conference. Portland, Oregon, USA.
+
+## 2016
+* Mostapha Roudsari, Sarith Subramaniam. 2016. Automating Radiance workflows with Python. The 15th Annual Radiance Workshop. Padua, Italy. Available from: https://www.radiance-online.org/community/workshops/2016-padua/presentations/213-SadeghipourSubramaniam-AutomatingWorkflows.pdf
+
 ## 2015
 * McNeil A. *genBSDF Tutorial [Internet].* 2015. Available from: https://www.radiance-online.org/learning/tutorials/Tutorial-genBSDF_v1.0.1.pdf
 
@@ -42,7 +47,6 @@
 * Mardaljevic J. 1999. *Daylight simulation: validation, sky models and daylight coefficients.* De Montfort University. Available from: https://dspace.lboro.ac.uk/dspace-jspui/bitstream/2134/23356/1/Mardaljevic-PhD-2000.pdf
 
 ## 1997
-* Chadwell R. *The RADIANCE Lighting Simulation and Rendering System [Internet].* 1997. Available from: http://radsite.lbl.gov/radiance/framew.html. Date Accessed: 02/11/2017
 
 * Ward G, Shakespeare R, Ehrlich C, Mardaljevic J, Phillips E, Apian-Bennewitz P. 1998. *Rendering with radiance: the art and science of lighting visualization.* Morgan Kaufmann San Francisco, CA. ISBN  1558604995
 
