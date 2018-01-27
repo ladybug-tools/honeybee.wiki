@@ -40,3 +40,15 @@ Daylight factor is currently only available as a gridbased recipe. Before execut
 5. `result` folder: This folder contains the results of the study and will be empty until one runs the simulation. After running the simulation the folder will contain two files:
    1. `<project name>.res`: Includes the original results from Radiance. Each line corresponds to an input sensor/test point, and has three values for Red, Green and Blue. 
    2. `<project name>.ill`: This is the total illuminance values calculated from `<project name>.res` file. When imported by Honeybee the values are divided by 100000 (sky illuminance) to calculate the daylight factor at each test point.
+
+### solar access
+The folder structure is identical to [daylight factor](#daylight-factor) however there are differences in input and output files.
+
+3. `sky folder`: Sky folder for solar access includes three files:  
+   1. `<project name>.sun`: This file contains the list of sun modifiers as solar[sun_count]. Each modifier is separated by a new line.
+   2. `<project name>_suns.mat`: This file contains light material for each modifier in `.sun` file. Since in solaraccess study we are not concerned with the exact intensity of the sun all the materials are set to `void light <modifier name> 0 0 3 1.0 1.0 1.0`
+   3. `<>_suns.rad`: This file contains sun geometry for each sun position as source.
+
+5. `result` folder: This folder contains the results of the study and will be empty until one runs the simulation. After running the simulation the folder will contain two files:
+   1. `<project name>.dc`: Includes the original results from Radiance. Each line corresponds to an input sensor/test point. The values in each line are separated for Red, Green and Blue for each input sun. The value of 0 indicates that the sun is not visible to the point. 
+   2. `<project name>.ill`: This file contains the cumulative coefficient value for each sun calculated from `<project name>.res` file. When imported by Honeybee the values are converted to 0/1 to calculate solar access for each input test point.
