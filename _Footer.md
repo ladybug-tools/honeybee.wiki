@@ -1,1 +1,1 @@
-In this document Honeybee refers to Honeybee[+] and not the legacy Honeybee project.
+<sup>In this document Honeybee refers to [Honeybee[+]](https://github.com/ladybug-tools/honeybee) and not the legacy [Honeybee](https://github.com/mostaphaRoudsari/honeybee) project.</sup>
