@@ -1,0 +1,1 @@
+In this document Honeybee refers to Honeybee[+] and not the legacy Honeybee project.
