@@ -1,6 +1,7 @@
 ## 2017
 
-* Geisler-Moroder D, Lee E, Ward G. 2017. Validation of the Five-Phase Method for Simulating Complex Fenestration Systems with Radiance against Field Measurements, The 15th International IBPSA Conference, San Fransisco, CA, USA. Available from: https://www.conftool.pro/bs2017/index.php/BS2017_Daylighting_02_1_2401_Geisler-Moroder_2017-04-12_00-39_a.pdf?page=downloadPaper&filename=BS2017_Daylighting_02_1_2401_Geisler-Moroder_2017-04-12_00-39_a.pdf&form_id=2401&form_version=final
+* Geisler-Moroder D, Lee E, Ward G. 2017. Validation of the Five-Phase Method for Simulating Complex Fenestration Systems with Radiance against Field Measurements, The 15th International IBPSA Conference, San Fransisco, CA, USA. Available from: 
+https://escholarship.org/uc/item/24h966pp
 
 * Subramaniam S, Mistrick RG. 2017. A More Accurate Approach for Calculating Illuminance with Daylight Coefficients. Proceedings of the 2017 Annual IES Conference. Portland, Oregon, USA.
 
