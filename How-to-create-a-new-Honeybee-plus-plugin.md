@@ -8,7 +8,7 @@ The short answers are yes and yes if someone who is expert in the platform wants
 
 Before we get to how you can write a new library you need to understand the structure of the code. Honeybee consists of a [core library](https://github.com/ladybug-tools/honeybee) which is developed in python and is developed on top the simulation engines. The inputs are coordinates, numbers and other standard python inputs. The core library is relatively large and has taken most of the time for the development and since it works with standard inputs it's platform agnostic.
 
-For instance you can create a honeybee surface by having the coordinates of the surface corners as a collection of (x, y, z) values. Then you can use `toRadString` and `toEpString` to get Radiance and EnergyPlus definitions for the surface.
+For instance you can create a honeybee surface by having the coordinates of the surface corners as a collection of (x, y, z) values. Then you can use `to_rad_string` and `to_ep_string` to get Radiance and EnergyPlus definitions for the surface.
 
 ![honeybee core](https://user-images.githubusercontent.com/2915573/29649249-fa3964d6-8860-11e7-9ec8-0ecf4418783e.png)
 
@@ -26,16 +26,16 @@ Take [the honeybee-grasshopper as an example](https://github.com/ladybug-tools/h
 ```python
 setattr(sys.modules[__name__], 'isplus', True)
 ```
-This line sets the `isplus` property for honeybee to True. This is important because all the methods inside core libraries which are using the [+] functions have a check for isplus. Take the [`fromGeometry` method](https://github.com/ladybug-tools/honeybee/blob/df44000ad217e6a454e38dd664e623f8a14739a9/honeybee/hbfensurface.py#L100) for `HBSurface` as an example. This method calls functions from the [+] library to the geometry to coordinates. The first line in the method checks if the call is coming from a [+] library before executing the main part of the method, and that's why we need to overwrite `isplus` property.
+This line sets the `isplus` property for honeybee to True. This is important because all the methods inside core libraries which are using the [+] functions have a check for isplus. Take the [`from_geometry` method](https://github.com/ladybug-tools/honeybee/blob/df44000ad217e6a454e38dd664e623f8a14739a9/honeybee/hbfensurface.py#L100) for `HBSurface` as an example. This method calls functions from the [+] library to the geometry to coordinates. The first line in the method checks if the call is coming from a [+] library before executing the main part of the method, and that's why we need to overwrite `isplus` property.
 
 ```python
     assert honeybee.isplus, \
-            '"fromGeometries" method can only be used in [+] libraries.'
+            '"from_geometries" method can only be used in [+] libraries.'
 ```
 
 As you can see the code has no dependencies from Grasshopper or Rhino and so for your new library you can just copy the `__init__.py` from honeybee-grasshopper! Bingo.
 
-The second file is the only file that you really need to re-write. In the [current version](https://github.com/ladybug-tools/honeybee-grasshopper/blob/30a8e955e53e9a799865a473725590a86539ca9f/honeybee/plus.py) there is only 3 methods that you need to re-write: *extractGeometryPoints*, *xyzToGeometricalPoints* and *polygon*. The first one is the one that can take an hour or so but the other two function should take a couple of minutes to write. Once you have theses functions you basically have your new [+] library ready to go! As easy at that.
+The second file is the only file that you really need to re-write. In the [current version](https://github.com/ladybug-tools/honeybee-grasshopper/blob/30a8e955e53e9a799865a473725590a86539ca9f/honeybee/plus.py) there is only 3 methods that you need to re-write: *extract_geometry_points*, *xyz_to_geometrical_points* and *polygon*. The first one is the one that can take an hour or so but the other two function should take a couple of minutes to write. Once you have theses functions you basically have your new [+] library ready to go! As easy at that.
 
 ## What about the plugin itself? Can I recreate the nodes from one of the available plugins?
 The answer depends on the platform. We have [a script that takes the Grasshopper components and creates the Dynamo nodes](https://www.youtube.com/watch?v=UVMwuBM4cns)! But this is possible because Dynamo nodes are XML files. The script uses [dyfpy](https://github.com/mostaphaRoudsari/dyfpy) library which can be modified for new platforms.
