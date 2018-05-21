@@ -24,7 +24,7 @@ This folder include radiance files that are added by user to the scene as opaque
 
 For direct calculation honeybee generates a filename.blk file from input files.
 
-## scene/static
+## scene/mixed
 This folder includes all the surfaces in the scene with custom materials for direct calculation. Use this folder for surfaces such as interior glass surfaces or exterior highly reflective surfaces that should not turn black in direct calculation. Similar to opaque folder there are only 3 files in this folder:
 1. `geometry.rad`: This file includes all radiance surfaces. Keep in mind that this file should not include any of the modifiers itself.
 2. `material.rad`: This file includes all the modifiers for surfaces in `geometry.rad`.
@@ -32,7 +32,7 @@ This folder includes all the surfaces in the scene with custom materials for dir
 
 For direct calculation Honeybee uses `material.blk` and `geometry.rad`. It uses `material.rad` and `geometry.rad` for other cases.
 
-## scene/static/additional_files
+## scene/mixed/additional_files
 This folder include radiance files that are added by user to the scene for non-opaque geometries. To ensure the order of the files will be loaded correctly either merge all the files into a single file or start the names with numbers to sort the files as needed. The files in this folder should only include non-opaque surfaces.
 
 For all the calculation honeybee will use the same input files in this folder.
